@@ -94,7 +94,7 @@ Each also has a dark "terminal" twin at `<edition>-terminal/` for sending as a l
 ## 📞 Contact Information
 
 - **📧 Email:** ahmad_abdulgawad.mahmoud@yahoo.com
-- **📱 Phone:** +20 112 687 3152 | +966 507 242 916
+- **📱 Phone:** +20 112 687 3152 | +966 579 841 169
 - **📍 Location:** Cairo, Egypt
 - **💼 LinkedIn:** [ahmadabdulgawadmahmoud](https://www.linkedin.com/in/ahmadabdulgawadmahmoud/)
 
